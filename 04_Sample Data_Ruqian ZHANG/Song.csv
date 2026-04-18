@@ -1,0 +1,14 @@
+song_id,song_name,duration,language,album_id,genre_id
+401,"Blue and White Porcelain",239,Chinese,301,2
+402,"Chrysanthemum Terrace",273,Chinese,301,2
+403,"I Only Care About You",210,Chinese,302,2
+404,Hello,295,English,303,3
+405,"Send My Love",223,English,303,3
+406,"Blank Space",231,English,304,3
+407,Style,231,English,304,3
+408,"I Have Lost My Mind",235,Russian,305,4
+409,"Do Not Believe, Do Not Fear, Do Not Ask",210,Russian,305,4
+410,"One Summer Day",258,"No Lyrics",306,1
+411,"A Town with an Ocean View",194,"No Lyrics",306,1
+412,Lemon,255,Japanese,307,5
+413,Flamingo,237,Japanese,307,5

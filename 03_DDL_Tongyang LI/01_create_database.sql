@@ -1,0 +1,3 @@
+DROP DATABASE IF EXISTS MusicStream;
+CREATE DATABASE MusicStream;
+USE MusicStream;

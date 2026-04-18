@@ -1,0 +1,7 @@
+user_id,username,gender,birthday,register_date,membership_type
+101,emma_wang,Female,2002-04-12,2024-09-01,"Student Premium"
+102,daniel_liu,Male,2000-11-05,2024-09-03,Free
+103,sophia_chen,Female,2001-07-21,2024-09-10,Premium
+104,ryan_zhao,Male,1999-02-18,2024-09-15,Free
+105,olivia_lin,Female,2003-01-30,2024-09-18,Premium
+106,mason_he,Male,2001-09-09,2024-09-20,Family
